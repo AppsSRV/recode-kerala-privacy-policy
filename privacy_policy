@@ -1,40 +1,93 @@
-Privacy Policy for Recode Kerala App
+Privacy Policy for Livable App
 
 Effective Date: October 25, 2025
 
 1. Introduction
-Recode Kerala (“we”, “our”, “us”) respects your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use our app.
+
+Livable (“we”, “our”, “us”) respects your privacy. This Privacy Policy explains how we collect, use, and protect your information when you use our mobile application (“Livable App”).
 
 2. Information We Collect
 
-The app scans QR codes and sends the code to our server for verification.
+When you use the Livable App, we may collect:
 
-We do not collect personally identifiable information (name, email, phone number, etc.) unless explicitly provided.
+Login & Authentication Data
 
-3. How We Use Information
+Mobile number (used for OTP-based login and account identification).
 
-To verify registrations via scanned QR codes.
+One-Time Password (OTP) for verification (not stored after verification).
 
-To improve app performance and security.
+Usage & Technical Data
+
+Device information (such as device model, OS version, and unique identifiers where applicable).
+
+Log data (such as IP address, access time, app version, and actions taken within the app).
+
+Optional / Operational Data
+Depending on your role and permissions within Livable, we may process additional operational data related to your usage inside the app (for example: branch, company, and internal identifiers assigned to you by Livable’s systems).
+
+We do not collect personally identifiable information such as your name, email, or profile details unless it is provided by you or configured by your organization within the Livable system.
+
+3. How We Use Your Information
+
+We use the information collected through the Livable App to:
+
+Authenticate you via mobile number and OTP.
+
+Manage and maintain your user session securely.
+
+Provide access to features and modules based on your role and permissions.
+
+Improve app performance, reliability, and user experience.
+
+Enhance security, detect misuse, and prevent unauthorized access.
 
 4. Data Sharing
 
-We do not share your data with third parties except for services required to operate the app (e.g., server hosting).
+We do not sell or rent your data to third parties.
+
+We may share data only in the following cases:
+
+Service Providers:
+With trusted third-party vendors (e.g., hosting providers, push notification services, analytics, etc.) solely for operating and supporting the app.
+
+Legal & Compliance:
+If required by law, regulation, legal process, or governmental request.
+
+All such partners are expected to follow appropriate data protection and confidentiality obligations.
 
 5. Security
 
-We implement reasonable technical measures to protect the information sent through the app.
+We implement reasonable technical and organizational measures to protect the information transmitted through and stored by the Livable App, including:
+
+Encrypted communication with our servers where applicable.
+
+Access controls and authentication mechanisms.
+
+Periodic security reviews and infrastructure hardening.
+
+However, no method of transmission over the internet or electronic storage is 100% secure, and we cannot guarantee absolute security.
 
 6. Your Rights
 
-You may request information about the data we store from your usage.
+Depending on your jurisdiction and organizational setup, you may have rights such as:
 
-You may contact us at [your-email@example.com
-] for any concerns regarding privacy.
+Requesting information about what data related to your app usage is stored.
+
+Requesting correction or update of certain information.
+
+Requesting deletion or restriction of certain data, subject to contractual and legal obligations.
+
+To exercise any such rights, please contact us using the details in the Contact Us section below.
 
 7. Changes to this Policy
 
-We may update this Privacy Policy from time to time. The updated policy will be posted here.
+We may update this Privacy Policy from time to time. Any changes will be reflected in this document and the “Effective Date” will be updated accordingly.
+
+Continued use of the Livable App after changes are made will be considered as acceptance of the updated Privacy Policy.
 
 8. Contact Us
-If you have any questions about this Privacy Policy, please contact us at:
+
+If you have any questions, concerns, or requests related to this Privacy Policy or data handling in the Livable App, please contact us at:
+
+Email: [your-email@example.com
+]
